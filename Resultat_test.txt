@@ -1,0 +1,25 @@
+Résultats pour set de test:
+
+Moyenne Adélie   : (0, 38.73, 18.29, 189.35, 3678.35, 0)
+Moyenne Papou    : (1, 46.9, 14.92, 217.33, 5039.84, 0)
+Moyenne Jugulaire: (2, 49.64, 18.2, 195.67, 3729.4, 0)
+
+===== RidgeClassifier - TEST =====
+
+Matrice de confusion :
+[[88  0  0]
+ [ 0 55  0]
+ [ 2  0 46]]
+
+Accuracy : 98.95%
+
+Rapport de classification :
+              precision    recall  f1-score   support
+
+      Adélie       0.98      1.00      0.99        88
+       Papou       1.00      1.00      1.00        55
+   Jugulaire       1.00      0.96      0.98        48
+
+    accuracy                           0.99       191
+   macro avg       0.99      0.99      0.99       191
+weighted avg       0.99      0.99      0.99       191
